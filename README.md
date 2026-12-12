@@ -14,6 +14,7 @@ Images used in my osu! beatmap descriptions (hosted here because osu!'s image pr
 | Aline Barros - Dada Gugu | `dada-gugu/aline_barros_-_dada_gugu_banner.gif` | `[img]https://raw.githubusercontent.com/Dropinx/osu-assets/main/dada-gugu/aline_barros_-_dada_gugu_banner.gif[/img]` |
 | KoçitSkoria - empty | `empty/empty.gif` | `[img]https://raw.githubusercontent.com/Dropinx/osu-assets/main/empty/empty.gif[/img]` |
 | miraie x YUJU x blackwinterwells - memories | `memories/memories.gif` | `[img]https://raw.githubusercontent.com/Dropinx/osu-assets/main/memories/memories.gif[/img]` |
+| Futsal League - Promessas (feat. YUNG LIXO & Hakuro) | `promessas/banner.png` | `[img]https://raw.githubusercontent.com/Dropinx/osu-assets/main/promessas/banner.png[/img]` |
 
 Recovered after tinypic.host went offline: the Christmas Song, Eu Li Na Biblia and Dada Gugu GIFs come from Wayback Machine captures of osu!'s image proxy; the DAZBEE - Heroine GIF comes from osu!'s own archive (imgur-archive.ppy.sh). The empty and memories banners were lost and recreated from their original artwork.
 
